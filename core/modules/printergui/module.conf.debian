@@ -1,7 +1,4 @@
 #!/bin/bash
-REQUIRED_MODULES="
-	qt5core
-"
 REQUIRED_INSTALLED_PACKAGES="
 	libcups2-dev
 "

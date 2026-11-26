@@ -1,7 +1,6 @@
 #!/bin/bash
 REQUIRED_INSTALLED_PACKAGES="
 	libxss-dev
-	libqt5x11extras5-dev
 	libvncserver-dev
 	xinput
 	wmctrl

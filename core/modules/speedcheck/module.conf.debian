@@ -1,6 +1,6 @@
 #!/bin/bash
 REQUIRED_MODULES="
-	qt5core
+	qt6core
 "
 REQUIRED_INSTALLED_PACKAGES="	
 	cmake

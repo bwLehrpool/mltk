@@ -1,0 +1,16 @@
+#!/bin/bash
+REQUIRED_INSTALLED_PACKAGES="
+	cmake
+	qt6-svg-dev
+	qt6-qmake
+	qt6-base-dev
+	qt6-tools-dev
+"
+
+REQUIRED_CONTENT_PACKAGES="
+	gnome-icon-theme
+	libqt6gui6
+	libqt6svg6
+	qt6ct
+	qt6-translations-l10n
+"

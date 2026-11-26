@@ -1,9 +1,9 @@
 #!/bin/bash
 REQUIRED_INSTALLED_PACKAGES="
-	liblightdm-qt5-3-dev
-	qtwebengine5-dev
+	liblightdm-qt6-3-dev
+	qt6-webengine-dev
 "
 
 REQUIRED_CONTENT_PACKAGES="
-	liblightdm-qt5-3-0
+	liblightdm-qt6-3-0
 "
